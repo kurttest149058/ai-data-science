@@ -1,5 +1,1 @@
-With this project, I want to try and figure out which areas of San Francisco are the most vulnerable to floods and find ways to help them
-prepare for it. This topic is very interesting to me because we just saw the floods in Nepal that caused so much damage, so we should try
-to prevent that much damage from happening in the future. Nature is very unpredictable so even a little bit of foresight could help a lot.
-The data that I will need is about which groups/demographics of people are in dangerous zones so I can figure out the best things to do
-for them based on their needs and limits. I expect to use data that includes the percentages of different categories for each region. 
+With this project, I want to try and figure out which injuries are most common and most impactful to the football players. This topic is very interesting to me because a single injury has the ability to completely destroy someone’s sports career, which can be devastating. Physical therapists can therefore find out ways to prevent this from happening. I will need data from several different football teams and what kind of injuries players have had, the severity/impact it had on their season, and also when it happened. 
