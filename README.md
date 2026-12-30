@@ -73,12 +73,12 @@ Previous injury type alone provides limited information for predicting report st
 
 File map:
 ai-data-science
-├── results
-├── README.md
-├── paper
-├── notebook
+├── Paper
+├── Google Colab Notebook
 ├── DATA_DOCUMENTATION.md
 ├── PROJECT_IDEA.md
+├── README.md
+├── figures
 └── dataset
 
 References: 
